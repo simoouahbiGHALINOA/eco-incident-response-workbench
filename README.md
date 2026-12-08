@@ -1,5 +1,7 @@
-# Nicholas C. Zakas
+# ECO-SYS Incident Response Workbench
 
-![ Nicholas C. Zakas ](https://github.com/nzakas.png?size=200)
+**Domain:** Defensive cybersecurity
 
-GitHub profile: https://github.com/nzakas
+**Project concept:** Support secure development, asset visibility, access controls, policy checks, privacy, and incident readiness.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
