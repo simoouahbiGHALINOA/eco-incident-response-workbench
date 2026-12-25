@@ -1,5 +1,5 @@
 {
-  "name": "eco-incident-response-workbench",
+  "name": "@eco/incident-response-workbench",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
